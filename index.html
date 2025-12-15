@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+  <main class="d-flex align-items-center justify-content-center">
+  <div class="container theMain d-flex flex-column align-items-center">
+
+      <h1 class="m-2">TO DO LIST</h1>
+
+
+       <div class="input-group mb-3">
+            <input type="text" class="form-control taskInput" placeholder="Write new task here" aria-label="Recipient’s username" aria-describedby="button-addon2">
+            <button class="btn btn-info"onclick="addTask()">Add task</button>
+            <button class="btn btn-danger" onclick="removeTasks()">Remove all</button>
+       </div>
+
+
+    <div class=" taskContent col-12 d-flex flex-column justify-content-center ">
+
+
+        <div class="mini-task col-12 d-flex align-items-center justify-content-between m-1">
+             <h2>Study</h2>
+             <div class="d-flex">
+                 <button type="button" class="btn btn-dark m-2">Delete task</button>
+                 <button type="button" class="btn btn-success m-2">Update task</button>
+             </div>
+        </div>
+
+
+        <div class="mini-task col-12 d-flex align-items-center justify-content-between m-1">
+             <h2>Pray</h2>
+             <div class="d-flex">
+                 <button type="button" class="btn btn-dark m-2">Delete task</button>
+                <button type="button" class="btn btn-success m-2">Update task</button>
+             </div>
+        </div>
+
+
+
+        <div class="mini-task col-12 d-flex align-items-center justify-content-between m-1">
+             <h2>GYM</h2>
+             <div class="d-flex">
+                <button type="button" class="btn btn-dark m-2">Delete task</button>
+                <button type="button" class="btn btn-success m-2">Update task</button>
+             </div>
+        </div>
+
+
+
+        <div class="mini-task col-12 d-flex align-items-center justify-content-between m-1">
+             <h2>Clean home</h2>
+             <div class="d-flex">
+                <button type="button" class="btn btn-dark m-2">Delete task</button>
+                <button type="button" class="btn btn-success m-2">Update task</button>
+             </div>
+        </div>
+
+
+
+        <div class="mini-task col-12 d-flex align-items-center justify-content-between m-1">
+             <h2>Read books</h2>
+             <div class="d-flex">
+                <button type="button" class="btn btn-dark m-2">Delete task</button>
+                <button type="button" class="btn btn-success m-2">Update task</button>
+             </div>
+        </div>
+
+
+       
+    </div>     
+  </div>
+  </main>
+
+    <script src="./js/index.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
